@@ -1,0 +1,13 @@
+
+# Dependencies
+node_modules/
+
+.env
+
+# Logs
+npm-debug.log*
+
+# Generated files
+coverage/
+dist/
+.DS_Store
